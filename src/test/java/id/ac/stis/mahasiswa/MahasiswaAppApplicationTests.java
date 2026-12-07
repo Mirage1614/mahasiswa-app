@@ -1,4 +1,4 @@
-package id.ac.stis.mahasiswaapp;
+package id.ac.stis.mahasiswa;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
